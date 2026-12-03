@@ -20,6 +20,30 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "karta-podarunkowa-swiateczna",
+    title: "Karta podarunkowa jako prezent świąteczny: termin ważności, zwrot i bankructwo sklepu (2026)",
+    description: "Karta podarunkowa od Mikołaja ma termin ważności, który już minął, a sklep odmawia zwrotu pieniędzy? Sprawdź, kiedy taki zapis jest niedozwoloną klauzulą.",
+    date: "2026-12-03",
+    readTime: "7 min",
+    category: "Prezenty",
+    titleEn: "Gift Card as a Christmas Present: Validity Period, Refunds and Store Bankruptcy (2026)",
+    descriptionEn: "Your Christmas gift card has an expiry date that already passed and the store refuses a refund? Here is when that clause is simply unlawful under Polish law.",
+    categoryEn: "Gifts",
+    readTimeEn: "7 min",
+    faq: [
+      { q: "Czy sklep może ustalić dowolnie krótki termin ważności karty podarunkowej, np. miesiąc?", a: "Formalnie nie ma ustawowego minimum, bo karty podarunkowe nie są odrębnie uregulowane — ich zasady wynikają ze swobody umów (art. 353¹ Kodeksu cywilnego). Jednak termin, który jest tak krótki, że w praktyce uniemożliwia realne wykorzystanie zapłaconej kwoty, może zostać uznany za niedozwolone postanowienie umowne na podstawie art. 385¹ § 1 Kodeksu cywilnego i nie wiązać konsumenta, zwłaszcza gdy nie był jasno komunikowany przed zakupem." },
+      { q: "Nie zdążyłem/-am wykorzystać karty podarunkowej w terminie — czy sklep musi oddać mi pieniądze?", a: "Nie ma do tego ogólnego, ustawowego prawa — to zależy od regulaminu konkretnego sklepu i od tego, czy sam termin był ustalony rzetelnie. Jeśli termin był rozsądny i jasno podany przed zakupem, sklep może odmówić zwrotu po jego upływie. Jeśli był wyjątkowo krótki lub niejasny, możesz powołać się na niedozwolony charakter takiego zapisu i żądać przedłużenia terminu albo zwrotu niewykorzystanej kwoty." },
+      { q: "Kupiłam prezent za kartę podarunkową, a towar okazał się wadliwy — jak go zareklamować?", a: "Tak samo, jak każdy inny towar kupiony za gotówkę lub kartą płatniczą. Przysługuje Ci prawo do reklamacji z tytułu niezgodności towaru z umową (art. 43b UPK), 2 lata na zgłoszenie wady (art. 43c ust. 1 UPK) i prawo wyboru naprawy albo wymiany (art. 43d UPK). Forma płatności nie ma tu żadnego znaczenia." },
+      { q: "Sklep, w którym mam niewykorzystaną kartę podarunkową, ogłosił upadłość — co mogę zrobić?", a: "Musisz zgłosić swoją wierzytelność sędziemu-komisarzowi w terminie wskazanym w postanowieniu o ogłoszeniu upadłości, który wynosi od miesiąca do trzech miesięcy od obwieszczenia (art. 51 ust. 1 pkt 5 i art. 236 ustawy — Prawo upadłościowe), podając kwotę i dowód zakupu karty. Nie masz gwarancji pełnego zwrotu, bo wierzytelności konsumentów zaspokaja się proporcjonalnie z tego, co zostanie z majątku firmy — ale bez zgłoszenia nie masz żadnych szans na odzyskanie czegokolwiek." },
+    ],
+    faqEn: [
+      { q: "Can a store set an arbitrarily short validity period for a gift card, e.g. one month?", a: "Formally there is no statutory minimum, since gift cards aren't separately regulated — their terms rest on freedom of contract (Art. 353¹ of the Civil Code). However, a period so short that it effectively prevents the consumer from actually using the money paid can be found an unfair contractual term under Art. 385¹ §1 of the Civil Code and not bind the consumer, especially if it wasn't clearly communicated before purchase." },
+      { q: "I didn't manage to use my gift card in time — does the store have to refund me?", a: "There's no general statutory right to that — it depends on that store's own terms and on whether the deadline itself was set fairly. If the period was reasonable and clearly stated before purchase, the store can refuse a refund once it has passed. If it was unusually short or unclear, you can argue the clause is unfair and demand an extension or a refund of the unused amount." },
+      { q: "I bought a gift with a gift card and the item turned out to be defective — how do I complain?", a: "Exactly like any other item bought with cash or a payment card. You're entitled to a complaint for non-conformity of goods (Art. 43b of the Consumer Rights Act), 2 years to report the defect (Art. 43c §1), and the right to choose repair or replacement (Art. 43d). The payment method is irrelevant here." },
+      { q: "The store where I have an unused gift card declared bankruptcy — what can I do?", a: "You must file your claim with the supervising judge within the deadline stated in the bankruptcy order, which runs from one to three months from the announcement (Art. 51(1)(5) and Art. 236 of the Bankruptcy Law), stating the amount and proof of purchase of the card. You have no guarantee of a full refund, since consumer claims are satisfied proportionally from whatever remains of the company's assets — but without filing, you have no chance of recovering anything." },
+    ],
+  },
+  {
     slug: "odwolany-koncert-zwrot-biletu",
     title: "Odwołany koncert albo bal sylwestrowy: jak odzyskać pieniądze za bilet (2026)",
     description: "Koncert albo bal sylwestrowy odwołany tydzień przed wydarzeniem, a organizator proponuje tylko voucher? Sprawdź, kiedy masz prawo do pełnego zwrotu za bilet.",

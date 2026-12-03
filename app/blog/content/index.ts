@@ -2,6 +2,7 @@ import type { FC } from "react";
 
 // PL
 import ReklamacjaAirbnbBooking from "./reklamacja-airbnb-booking";
+import KartaPodarunkowaSwiateczna from "./karta-podarunkowa-swiateczna";
 import ReklamacjaKwiatyWszystkichSwietych from "./reklamacja-kwiaty-wszystkich-swietych";
 import ReklamacjaPrimark from "./reklamacja-primark";
 import ReklamacjaSamochoduZKomisu from "./reklamacja-samochodu-z-komisu";
@@ -87,6 +88,7 @@ import ReklamacjaKauflandEn from "./reklamacja-kaufland.en";
 
 const CONTENT: Record<string, FC> = {
   "reklamacja-airbnb-booking": ReklamacjaAirbnbBooking,
+  "karta-podarunkowa-swiateczna": KartaPodarunkowaSwiateczna,
   "reklamacja-primark": ReklamacjaPrimark,
   "reklamacja-samochodu-z-komisu": ReklamacjaSamochoduZKomisu,
   "reklamacja-zalando": ReklamacjaZalando,
