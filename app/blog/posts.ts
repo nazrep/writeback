@@ -20,6 +20,30 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "reklamacja-zabawki-swiatecznej",
+    title: "Reklamacja zabawki świątecznej: zepsuta zabawka, bezpieczeństwo dziecka i zwrot (2026)",
+    description: "Zabawka rozpadła się dzień po Wigilii albo ma odpadające małe elementy grożące zadławieniem? Sprawdź, jak ją reklamować i gdzie zgłosić niebezpieczny produkt.",
+    date: "2026-12-10",
+    readTime: "7 min",
+    category: "Zabawki",
+    titleEn: "Complaint About a Christmas Toy: Broken Toy, Child Safety and Refunds (2026)",
+    descriptionEn: "A toy fell apart the day after Christmas, or has small parts that pop off? Here's how to complain about it and where to report an unsafe product for kids.",
+    categoryEn: "Toys",
+    readTimeEn: "7 min",
+    faq: [
+      { q: "Czy mogę reklamować zabawkę, jeśli zepsuła się podczas normalnej zabawy dziecka?", a: "Tak. Zwykłe używanie zabawki zgodne z jej przeznaczeniem nigdy nie wyklucza reklamacji wady fabrycznej — przeciwnie, zabawka ma wytrzymać właśnie takie użytkowanie. Przez 2 lata od zakupu działa domniemanie z art. 43c ust. 1 ustawy o prawach konsumenta (UPK): to sprzedawca musi udowodnić, że uszkodzenie wynika z wyraźnie nieprawidłowego używania wbrew instrukcji, a nie Ty musisz dowodzić, że produkt był wadliwy." },
+      { q: "Zabawka nie ma oznakowania CE ani instrukcji w języku polskim — czy to podstawa do reklamacji?", a: "To osobny problem od samej reklamacji wady, ale równie ważny. Zgodnie z dyrektywą 2009/48/WE o bezpieczeństwie zabawek, wdrożoną ustawą z 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku, każda zabawka wprowadzona na polski rynek musi mieć oznakowanie CE oraz instrukcję i ostrzeżenia w języku polskim. Brak tych elementów oznacza, że produkt nie spełnia wymogów bezpieczeństwa — możesz zarówno żądać zwrotu pieniędzy od sprzedawcy, jak i zgłosić sprawę do UOKiK jako potencjalnie niebezpieczny produkt." },
+      { q: "Kupiłam zabawkę na kramie świątecznym, od sprzedawcy bez znanej marki — czy mam takie same prawa jak w dużym sklepie?", a: "Tak, o ile sprzedawca działa jako przedsiębiorca, a nie osoba prywatna sprzedająca okazjonalnie rzeczy używane. Przepisy UPK o niezgodności towaru z umową (art. 43b–43e) nie zależą od wielkości czy renomy sklepu. W praktyce warto zachować paragon lub potwierdzenie płatności, bo przy mniejszych, nieoznakowanych straganach to często jedyny dowód, że dana osoba faktycznie prowadziła tam sprzedaż." },
+      { q: "Zabawka ma małe elementy, które łatwo odpadają i mogłyby trafić do ust dziecka — jak to zgłosić poza reklamacją w sklepie?", a: "Niezależnie od reklamacji wady, zgłoś to jako produkt niebezpieczny do UOKiK, który nadzoruje bezpieczeństwo produktów na rynku na podstawie unijnego rozporządzenia 2023/988 o ogólnym bezpieczeństwie produktów (GPSR), stosowanego od 13 grudnia 2024 r. UOKiK może przekazać zgłoszenie do unijnego systemu Safety Gate i nakazać wycofanie całej wadliwej partii zabawek z rynku, co chroni też inne dzieci, które mogły dostać taki sam egzemplarz." },
+    ],
+    faqEn: [
+      { q: "Can I complain about a toy that broke during a child's normal play?", a: "Yes. Ordinary use of a toy for its intended purpose never rules out a complaint over a manufacturing defect — on the contrary, the toy is supposed to withstand exactly that kind of use. For 2 years after purchase, Art. 43c §1 of the Consumer Rights Act presumes the defect existed at the time of sale: the seller must prove the damage came from clearly improper use against the instructions, not the other way around." },
+      { q: "The toy has no CE marking or Polish-language instructions — is that grounds for a complaint?", a: "That's a separate issue from the defect complaint, but just as important. Under Directive 2009/48/EC on toy safety, implemented in Poland by the Act of 13 April 2016 on conformity assessment and market surveillance systems, every toy placed on the Polish market must carry CE marking and have instructions and warnings in Polish. Missing these means the product fails to meet safety requirements — you can both demand a refund from the seller and report it to UOKiK (the Office of Competition and Consumer Protection) as a potentially unsafe product." },
+      { q: "I bought a toy at a Christmas market stall from an unbranded seller — do I have the same rights as at a big store?", a: "Yes, as long as the seller is acting as a business, not a private person occasionally selling used items. The Consumer Rights Act provisions on non-conformity of goods (Art. 43b–43e) don't depend on the store's size or reputation. In practice, keep the receipt or payment confirmation, since at smaller, unbranded stalls it's often the only proof that person was actually trading there." },
+      { q: "The toy has small parts that easily come off and could end up in a child's mouth — how do I report that beyond the store complaint?", a: "Separately from the defect complaint, report it as a dangerous product to UOKiK, which oversees product safety under the EU General Product Safety Regulation 2023/988 (GPSR), applicable since 13 December 2024. UOKiK can forward the report to the EU's Safety Gate system and order the entire defective batch of toys withdrawn from the market, protecting other children who may have received the same item." },
+    ],
+  },
+  {
     slug: "karta-podarunkowa-swiateczna",
     title: "Karta podarunkowa jako prezent świąteczny: termin ważności, zwrot i bankructwo sklepu (2026)",
     description: "Karta podarunkowa od Mikołaja ma termin ważności, który już minął, a sklep odmawia zwrotu pieniędzy? Sprawdź, kiedy taki zapis jest niedozwoloną klauzulą.",

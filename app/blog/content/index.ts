@@ -49,6 +49,7 @@ import ReklamacjaReserved from "./reklamacja-reserved";
 import ReklamacjaApart from "./reklamacja-apart";
 import ReklamacjaBiedronka from "./reklamacja-biedronka";
 import ReklamacjaXKom from "./reklamacja-x-kom";
+import ReklamacjaZabawkiSwiatecznej from "./reklamacja-zabawki-swiatecznej";
 import ReklamacjaCastorama from "./reklamacja-castorama";
 import ReklamacjaHomeYou from "./reklamacja-home-you";
 import ReklamacjaKaufland from "./reklamacja-kaufland";
@@ -134,6 +135,7 @@ const CONTENT: Record<string, FC> = {
   "reklamacja-apart": ReklamacjaApart,
   "reklamacja-biedronka": ReklamacjaBiedronka,
   "reklamacja-x-kom": ReklamacjaXKom,
+  "reklamacja-zabawki-swiatecznej": ReklamacjaZabawkiSwiatecznej,
   "reklamacja-castorama": ReklamacjaCastorama,
   "reklamacja-home-you": ReklamacjaHomeYou,
   "reklamacja-kaufland": ReklamacjaKaufland,
