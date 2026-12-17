@@ -64,6 +64,7 @@ import ReklamacjaWoltGlovoUberEats from "./reklamacja-wolt-glovo-uber-eats";
 import ReklamacjaZakupyBlackFriday from "./reklamacja-zakupy-black-friday";
 import SpoznionaDostawaPrzedSwietami from "./spozniona-dostawa-przed-swietami";
 import OdwolanyKoncertZwrotBiletu from "./odwolany-koncert-zwrot-biletu";
+import ReklamacjaMediaMarkt from "./reklamacja-media-markt";
 
 // EN
 import ReklamacjaSamochoduZKomisuEn from "./reklamacja-samochodu-z-komisu.en";
@@ -106,6 +107,7 @@ const CONTENT: Record<string, FC> = {
   "bank-odmawia-zwrotu": BankOdmawaZwrotu,
   "wypowiedzenie-umowy-abonamentowej": WypowiedzienieUmowyAbonamentowej,
   "reklamacja-media-expert": ReklamacjaMediaExpert,
+  "reklamacja-media-markt": ReklamacjaMediaMarkt,
   "reklamacja-rtv-euro-agd": ReklamacjaRtvEuroAgd,
   "reklamacja-telefonu": ReklamacjaTelefonu,
   "zwrot-od-kuriera": ZwrotOdKuriera,

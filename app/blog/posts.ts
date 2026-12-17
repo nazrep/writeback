@@ -20,6 +20,30 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "reklamacja-media-markt",
+    title: "Reklamacja Media Markt: zepsuty sprzęt, serwis producenta i zwrot (2026)",
+    description: "Sprzedawca odsyła Cię do autoryzowanego serwisu producenta zamiast przyjąć reklamację wadliwego sprzętu z Media Markt? Sprawdź, czego naprawdę możesz żądać.",
+    date: "2026-12-17",
+    readTime: "7 min",
+    category: "Elektronika",
+    titleEn: "Media Markt Complaints: Broken Electronics, Manufacturer Service and Refunds (2026)",
+    descriptionEn: "The store sends you to the manufacturer authorized service center instead of handling your Media Markt complaint? Here is what Polish law lets you demand.",
+    categoryEn: "Electronics",
+    readTimeEn: "7 min",
+    faq: [
+      { q: "Czy mogę reklamować sprzęt kupiony w Media Markt, jeśli zgubiłem paragon?", a: "Tak. Paragon jest tylko jednym z możliwych dowodów zakupu, a nie warunkiem reklamacji — art. 43b ustawy o prawach konsumenta (UPK) nie wymaga konkretnej formy dowodu. Wyciąg z konta, potwierdzenie płatności kartą, historia zakupów w aplikacji Media Markt Club albo e-mail z potwierdzeniem zamówienia online równie dobrze identyfikują transakcję. Sklep nie może odmówić przyjęcia reklamacji wyłącznie z powodu braku papierowego paragonu." },
+      { q: "Sklep twierdzi, że sam uszkodziłem sprzęt w transporcie do domu — kto musi to udowodnić?", a: "Przez pierwsze 2 lata od zakupu obowiązuje domniemanie, że wada istniała już w chwili wydania towaru (art. 43c ust. 3 UPK) — to Media Markt musi wykazać, że jest inaczej, zwykle poprzez niezależną ekspertyzę techniczną wykazującą uszkodzenie mechaniczne powstałe już po wydaniu sprzętu. Samo przypuszczenie pracownika bez takiej ekspertyzy nie jest wystarczającą podstawą do odmowy." },
+      { q: "Kupiłem laptop przez mediamarkt.pl z odbiorem w markecie, a po rozpakowaniu okazało się, że to nie to, czego szukałem — czy mogę go zwrócić, mimo że nic się w nim nie zepsuło?", a: "Tak, bo to wciąż zakup na odległość — zawarty przez internet, niezależnie od sposobu odbioru. Masz 14 dni na odstąpienie od umowy bez podania przyczyny, licząc od dnia odebrania sprzętu w markecie (art. 27 i art. 28 pkt 1 UPK). Sprzęt powinien wrócić w stanie niewykraczającym poza zwykłe sprawdzenie jego działania — możesz otworzyć pudełko i uruchomić laptopa, ale nie korzystać z niego tygodniami jak ze swojego." },
+      { q: "Po uznaniu reklamacji Media Markt proponuje mi voucher na zakupy zamiast zwrotu pieniędzy — czy muszę się zgodzić?", a: "Nie. Art. 43e UPK przyznaje Ci prawo do odstąpienia od umowy i zwrotu pełnej zapłaconej kwoty, gdy naprawa lub wymiana zawiodą albo okażą się niemożliwe. Zwrot powinien trafić do Ciebie tym samym sposobem płatności, jakiego użyłeś przy zakupie, a każda inna forma — np. voucher na zakupy — wymaga Twojej wyraźnej, dobrowolnej zgody. Bez niej możesz żądać zwrotu w pieniądzu." },
+    ],
+    faqEn: [
+      { q: "Can I complain about equipment bought at Media Markt if I lost the receipt?", a: "Yes. A receipt is just one possible proof of purchase, not a precondition for a complaint — Art. 43b of the Consumer Rights Act (UPK) requires no specific form of proof. A bank statement, card payment confirmation, purchase history in the Media Markt Club app, or an order confirmation email all identify the transaction just as well. The store cannot refuse a complaint solely because you lack a paper receipt." },
+      { q: "The store claims I damaged the equipment myself during transport home — who has to prove that?", a: "For the first 2 years after purchase, the law presumes the defect already existed at the time the goods were handed over (Art. 43c §3 UPK) — Media Markt has to show otherwise, usually through an independent technical expert opinion demonstrating that the mechanical damage arose only after delivery. A staff member's mere assumption, without such an expert opinion, is not sufficient grounds for refusal." },
+      { q: "I bought a laptop through mediamarkt.pl with in-store pickup, and after unpacking it I realized it wasn't what I was looking for — can I return it even though nothing is broken?", a: "Yes, because this is still a distance contract — concluded online, regardless of the pickup method. You have 14 days to withdraw without giving a reason, counted from the day you picked up the equipment at the store (Art. 27 and Art. 28(1) UPK). The equipment should come back in a condition that doesn't exceed what's needed to check how it works — you can open the box and turn the laptop on, but not use it for weeks as your own." },
+      { q: "After my complaint was accepted, Media Markt offers me a shopping voucher instead of a cash refund — do I have to accept that?", a: "No. Art. 43e UPK gives you the right to cancel the contract and get a full refund of the price paid when repair or replacement fails or turns out to be impossible. The refund should reach you via the same payment method you used to buy, and any other form — such as a shopping voucher — requires your clear, voluntary consent. Without it, you can demand a cash refund." },
+    ],
+  },
+  {
     slug: "reklamacja-zabawki-swiatecznej",
     title: "Reklamacja zabawki świątecznej: zepsuta zabawka, bezpieczeństwo dziecka i zwrot (2026)",
     description: "Zabawka rozpadła się dzień po Wigilii albo ma odpadające małe elementy grożące zadławieniem? Sprawdź, jak ją reklamować i gdzie zgłosić niebezpieczny produkt.",
